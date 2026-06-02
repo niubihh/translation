@@ -1,0 +1,31 @@
+#qutranslate-btn {
+  position: absolute; z-index: 2147483647; display: none; align-items: center; justify-content: center;
+  width: 32px; height: 32px; border-radius: 8px; background: #ffffff; border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1); cursor: pointer; color: #6366f1; transition: all 0.15s ease;
+}
+#qutranslate-btn:hover { background: #6366f1; color: #fff; border-color: #6366f1; box-shadow: 0 4px 16px rgba(99,102,241,0.3); transform: scale(1.05); }
+#qutranslate-bubble {
+  position: absolute; z-index: 2147483647; width: 320px; background: #fff; border: 1px solid #e5e7eb;
+  border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 14px; color: #1f2937; overflow: hidden; animation: qutSlideIn 0.2s ease;
+}
+@keyframes qutSlideIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+.qut-header { display: flex; align-items: center; padding: 10px 14px; border-bottom: 1px solid #f3f4f6; background: #fafafa; }
+.qut-title { font-weight: 600; font-size: 13px; color: #6366f1; }
+.qut-api { margin-left: auto; margin-right: 8px; font-size: 11px; color: #9ca3af; }
+.qut-close { background: none; border: none; font-size: 18px; color: #9ca3af; cursor: pointer; padding: 0 2px; line-height: 1; border-radius: 4px; }
+.qut-close:hover { color: #ef4444; background: #fef2f2; }
+.qut-body { padding: 14px; }
+.qut-source { color: #6b7280; font-size: 13px; line-height: 1.5; margin-bottom: 8px; word-break: break-word; }
+.qut-arrow { font-size: 11px; color: #9ca3af; margin-bottom: 8px; }
+.qut-result { font-size: 16px; font-weight: 500; color: #111827; line-height: 1.6; word-break: break-word; }
+.qut-loading { display: flex; align-items: center; gap: 10px; padding: 20px 0; justify-content: center; color: #9ca3af; }
+.qut-spinner { width: 18px; height: 18px; border: 2px solid #e5e7eb; border-top-color: #6366f1; border-radius: 50%; animation: qutSpin 0.6s linear infinite; }
+@keyframes qutSpin { to { transform: rotate(360deg); } }
+.qut-error { color: #ef4444; font-size: 13px; text-align: center; padding: 12px 0; }
+.qut-footer { display: flex; padding: 8px 14px 12px; gap: 8px; }
+.qut-btn { flex: 1; padding: 6px 10px; font-size: 12px; border: 1px solid #e5e7eb; border-radius: 6px; background: #fff; color: #374151; cursor: pointer; transition: all 0.15s ease; text-align: center; }
+.qut-btn:hover { background: #f9fafb; border-color: #d1d5db; }
+.qut-btn-swap:hover { border-color: #6366f1; color: #6366f1; }
+.qut-btn-copy:hover { border-color: #10b981; color: #10b981; }
